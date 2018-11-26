@@ -10,5 +10,7 @@
 
 上述三个模型与现有epoll模型联合调试
 
-多线程调试初步完成，重构连接部分代码
+多线程调试初步完成，重构连接部分代码，使用BindAdapter
+
+在map<int, BindAdapter>    _listeners体会使用指针的必要性
 
